@@ -10,7 +10,7 @@ It enables users to interact with the data through dynamic filters and explore d
 
 ## Dashboard Preview
 
-![Ecommerce Sales Dashboard](Screenshots/Ecommerce_Sales_Dashboard.png)
+📊 [View ecommerce power bI dashboard (PDF)](./ecommerce%20power%20bi%20dashboard.pdf)
 
 ## Project Objectives
 
